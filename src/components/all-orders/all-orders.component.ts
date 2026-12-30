@@ -6,7 +6,6 @@ import { CommonModule, DatePipe } from '@angular/common';
 @Component({
   selector: 'app-all-orders',
   templateUrl: './all-orders.component.html',
-  styleUrls: ['./all-orders.component.css'],
   imports: [DatePipe, CommonModule]
 })
 export class AllOrdersComponent implements OnInit {

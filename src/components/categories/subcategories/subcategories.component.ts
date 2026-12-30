@@ -6,7 +6,6 @@ import { CommonModule, DatePipe } from '@angular/common';
 @Component({
   selector: 'app-subcategories',
   templateUrl: './subcategories.component.html',
-  styleUrls: ['./subcategories.component.css'],
   imports: [CommonModule, DatePipe]
 })
 export class SubcategoriesComponent implements OnInit {
